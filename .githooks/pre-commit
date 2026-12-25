@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Blocks the commit if any skill is invalid.
+exec "$(git rev-parse --show-toplevel)/check.sh"

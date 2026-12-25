@@ -1,0 +1,51 @@
+{
+  "sources": {
+    "pstack": {
+      "repo": "cursor/plugins",
+      "branch": "main",
+      "root": "pstack/skills",
+      "sha": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1"
+    },
+    "tstack": {
+      "repo": "t3dotgg/tstack",
+      "branch": "main",
+      "root": "skills",
+      "sha": "b4260d887cf22bd26617cdf86847138577d46414"
+    },
+    "mattpocock": {
+      "repo": "mattpocock/skills",
+      "branch": "main",
+      "root": "skills",
+      "sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
+    }
+  },
+  "skills": {
+    "pastack-file-pr": [["tstack", "file-pr"]],
+    "pastack-babysit-pr": [["tstack", "babysit-pr"]],
+    "pastack-council": [["tstack", "council"]],
+    "pastack-full-stop": [["tstack", "full-stop"], ["tstack", "full-send"]],
+    "pastack-blast-radius": [["pstack", "blast-radius"]],
+    "pastack-interrogate": [["pstack", "interrogate"], ["pstack", "arena"]],
+    "pastack-unslop": [["pstack", "unslop"]],
+    "pastack-how": [["pstack", "how"]],
+    "pastack-principles": [
+      ["pstack", "principle-laziness-protocol"],
+      ["pstack", "principle-subtract-before-you-add"],
+      ["pstack", "principle-fix-root-causes"],
+      ["pstack", "principle-attack-the-premise"],
+      ["pstack", "principle-prove-it-works"],
+      ["pstack", "principle-test-behavior-not-implementation"],
+      ["pstack", "principle-boundary-discipline"],
+      ["pstack", "principle-type-system-discipline"],
+      ["pstack", "principle-model-the-domain"],
+      ["pstack", "principle-foundational-thinking"],
+      ["pstack", "principle-minimize-reader-load"],
+      ["pstack", "principle-make-operations-idempotent"]
+    ],
+    "pastack-architect": [["pstack", "architect"]],
+    "pastack-typescript": [["pstack", "typescript-best-practices"]],
+    "pastack-debug": [["mattpocock", "engineering/diagnosing-bugs"]],
+    "pastack-grill": [["mattpocock", "productivity/grilling"]],
+    "pastack-writing-for-agents": [["mattpocock", "productivity/writing-for-agents"]]
+  }
+}

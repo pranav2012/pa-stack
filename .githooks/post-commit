@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Installs the committed skills into every tool. Also pushes when `git config pastack.autopush true` is set.
+root="$(git rev-parse --show-toplevel)"
+"$root/sync.sh" >/dev/null && echo "pastack: synced to all tools"
+[ "$(git config --bool pastack.autopush)" = "true" ] || exit 0
+if git push -q 2>/dev/null; then
+  echo "pastack: pushed"
+else
+  echo "pastack: push failed (offline?). Run 'git push' later." >&2
+fi

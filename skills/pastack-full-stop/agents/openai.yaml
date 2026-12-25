@@ -1,0 +1,5 @@
+interface:
+  display_name: "pastack Full Stop"
+  short_description: "Take a change all the way to a merge-ready PR with one checkpoint"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,3 @@
+interface:
+  display_name: "pastack Architect"
+  short_description: "Design types, signatures, and module boundaries before writing code"

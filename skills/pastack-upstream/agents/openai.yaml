@@ -1,0 +1,5 @@
+interface:
+  display_name: "pastack Upstream"
+  short_description: "Check pstack, tstack, and mattpocock/skills for changes and port what you approve"
+policy:
+  allow_implicit_invocation: false
